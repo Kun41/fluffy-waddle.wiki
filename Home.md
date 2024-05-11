@@ -23,5 +23,5 @@ SceneChanger - er fyrir trigger og notar playerprefs til að færa stig í næst
 
 score - sýnir lokastig í síðustu valmynd
 
-
-all skriftur er her: 
+allt er her: [files](https://github.com/Kun41/fluffy-waddle/tree/main/assets/verkefni_5)
+skriftur er her: [skriftur](https://github.com/Kun41/fluffy-waddle/tree/main/assets/verkefni_5/scripts)

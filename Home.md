@@ -1,5 +1,5 @@
 ### Mynband af spilun leiks (e. walkthrough)
-[walkthrough](https://google.com)
+[walkthrough](https://youtu.be/y2ML_0gG4_M)
 ### Stutt lýsing á leik og viðbótum frá þér:
 í þessum leik ertu refur og þú þarft að fá stig og skjóta kylfurnar, ganga með w,a,s,d skjóta með c og hoppa með bili.
 
